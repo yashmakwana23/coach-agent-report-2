@@ -1,0 +1,191 @@
+{
+  "session_id": "20260205_193139",
+  "game_name": "Brawl Stars - Solo Showdown",
+  "game_package": "",
+  "duration_seconds": 40,
+  "total_frames": 40,
+  "clips_analyzed": 4,
+  "clips": [
+    {
+      "clip_number": 1,
+      "start_time": 1,
+      "end_time": 10,
+      "type": "POSITIONING",
+      "situation": "Nita | 8400 HP | Full Ammo | Bottom-left corner in bushes",
+      "good_play": "Retreating into the grass to break line of sight and allow health regeneration after a disadvantageous trade.",
+      "mistake": "Walking directly into the mid-range zone of an Emz where her spray hits most effectively.",
+      "threat": "Emz (Bot 1) to the north-west who controls the immediate corridor.",
+      "tip": "Target the power cube boxes to the north-east immediately to gain a health and damage advantage before the center becomes too crowded.",
+      "audio": {
+        "goodplay": {
+          "file": "audio/clip_001_goodplay.mp3",
+          "script": "Retreating into the grass to break line of sight and allow health regeneration after a disadvantageous trade.",
+          "duration": 6.8,
+          "voice": "en-US-GuyNeural"
+        },
+        "mistake": {
+          "file": "audio/clip_001_mistake.mp3",
+          "script": "Walking directly into the mid-range zone of an Emz where her spray hits most effectively.",
+          "duration": 6.0,
+          "voice": "en-US-GuyNeural"
+        },
+        "full": {
+          "file": "audio/clip_001_full.mp3",
+          "script": "Good play: Retreating into the grass to break line of sight and allow health regeneration after a disadvantageous trade.. Mistake: Walking directly into the mid-range zone of an Emz where her spray hits most effectively.. Tip: Target the power cube boxes to the north-east immediately to gain a health and damage advantage before the center becomes too crowded.",
+          "duration": 23.2,
+          "voice": "en-US-GuyNeural"
+        }
+      }
+    },
+    {
+      "clip_number": 2,
+      "start_time": 11,
+      "end_time": 20,
+      "type": "DEFENSIVE",
+      "situation": "Nita | 1100 HP | 1 Power Cube | Center bushes",
+      "good_play": "Secured a power cube before retreating.",
+      "mistake": "Walked directly into Emz's lingering spray; should have waited for the spray to dissipate before moving in.",
+      "threat": "Emz and Poco at 3 o'clock",
+      "tip": "Retreat further into the top-left bushes immediately because your health is critical and you need to regenerate.",
+      "audio": {
+        "goodplay": {
+          "file": "audio/clip_002_goodplay.mp3",
+          "script": "Secured a power cube before retreating.",
+          "duration": 2.4,
+          "voice": "en-US-GuyNeural"
+        },
+        "mistake": {
+          "file": "audio/clip_002_mistake.mp3",
+          "script": "Walked directly into Emz's lingering spray; should have waited for the spray to dissipate before moving in.",
+          "duration": 6.8,
+          "voice": "en-US-GuyNeural"
+        },
+        "full": {
+          "file": "audio/clip_002_full.mp3",
+          "script": "Good play: Secured a power cube before retreating.. Mistake: Walked directly into Emz's lingering spray; should have waited for the spray to dissipate before moving in.. Tip: Retreat further into the top-left bushes immediately because your health is critical and you need to regenerate.",
+          "duration": 17.6,
+          "voice": "en-US-GuyNeural"
+        }
+      }
+    },
+    {
+      "clip_number": 3,
+      "start_time": 21,
+      "end_time": 30,
+      "type": "OFFENSIVE",
+      "situation": "Nita | 4186 HP | 3 Ammo | Center-left, retreating north",
+      "good_play": "Using the corner of the brick wall to create distance and block the Bull's line of fire.",
+      "mistake": "Entering the central lane without scouting the left-side bushes; Nita should have fired a shot to check for high-damage brawlers.",
+      "threat": "8-cube Bull (Bot 6) approaching from the West",
+      "tip": "Target the Bull from maximum range to charge your Super while staying outside his lethal shotgun spread.",
+      "audio": {
+        "goodplay": {
+          "file": "audio/clip_003_goodplay.mp3",
+          "script": "Using the corner of the brick wall to create distance and block the Bull's line of fire.",
+          "duration": 6.8,
+          "voice": "en-US-GuyNeural"
+        },
+        "mistake": {
+          "file": "audio/clip_003_mistake.mp3",
+          "script": "Entering the central lane without scouting the left-side bushes; Nita should have fired a shot to check for high-damage brawlers.",
+          "duration": 8.0,
+          "voice": "en-US-GuyNeural"
+        },
+        "full": {
+          "file": "audio/clip_003_full.mp3",
+          "script": "Good play: Using the corner of the brick wall to create distance and block the Bull's line of fire.. Mistake: Entering the central lane without scouting the left-side bushes; Nita should have fired a shot to check for high-damage brawlers.. Tip: Target the Bull from maximum range to charge your Super while staying outside his lethal shotgun spread.",
+          "duration": 23.2,
+          "voice": "en-US-GuyNeural"
+        }
+      }
+    },
+    {
+      "clip_number": 4,
+      "start_time": 31,
+      "end_time": 40,
+      "type": "DEFENSIVE",
+      "situation": "Nita | 9200 HP (recovered from 312) | Super Charged | Center of map",
+      "good_play": "Maintaining maximum range from the Bull while at critical HP to allow natural healing to kick in.",
+      "mistake": "None",
+      "threat": "8-cube Bull approaching from the 7 o'clock position.",
+      "tip": "Deploy your Bear Super directly behind you to create a physical barrier between yourself and the Bull.",
+      "audio": {
+        "goodplay": {
+          "file": "audio/clip_004_goodplay.mp3",
+          "script": "Maintaining maximum range from the Bull while at critical HP to allow natural healing to kick in.",
+          "duration": 6.8,
+          "voice": "en-US-GuyNeural"
+        },
+        "full": {
+          "file": "audio/clip_004_full.mp3",
+          "script": "Good play: Maintaining maximum range from the Bull while at critical HP to allow natural healing to kick in.. Tip: Deploy your Bear Super directly behind you to create a physical barrier between yourself and the Bull.",
+          "duration": 14.8,
+          "voice": "en-US-GuyNeural"
+        }
+      }
+    }
+  ],
+  "final_analysis": {
+    "grade": "B",
+    "grade_reason": "Excellent recovery from critical health (312 HP) and effective kiting against Bull, though initial positioning against Emz was high-risk.",
+    "match_result": "Top 4 (Survival)",
+    "primary_focus": "Spacing and Range Management",
+    "timeline": {
+      "early": "Spawned in the bottom-left corner and utilized bushes for stealth while monitoring nearby opponents.",
+      "mid": "Engaged in a high-damage trade with Emz; secured a power cube but dropped to critical health before successfully retreating to heal.",
+      "late": "Recovered to full health, effectively kited a Bull to charge the Super, and maintained control of the center-left zone."
+    },
+    "good_plays": [
+      "Securing a power cube under heavy fire from Emz at 00:15.",
+      "Perfectly kiting the Bull at maximum range to charge the Super without taking damage at 00:32."
+    ],
+    "mistakes": [
+      "Walking directly into the lingering toxic spray of Emz at 00:16, nearly resulting in an early exit.",
+      "Entering the central lane at 00:24 without scouting the left-side bushes first."
+    ],
+    "missed_opportunities": [
+      "Could have prioritized the north-east power boxes in the first 5 seconds to gain a health advantage before the first encounter."
+    ],
+    "next_match_tips": [
+      "Deploy Nita's Bear Super as a physical shield between yourself and high-damage brawlers like Bull.",
+      "Wait for area-denial attacks (like Emz's clouds) to fully dissipate before moving into that space.",
+      "Focus on breaking nearby boxes immediately upon spawning to build a health buffer for mid-game skirmishes."
+    ],
+    "audio": {
+      "good_plays": [
+        {
+          "file": "audio/final_goodplay_001.mp3",
+          "script": "Securing a power cube under heavy fire from Emz at 00:15.",
+          "duration": 4.4,
+          "voice": "en-US-GuyNeural"
+        },
+        {
+          "file": "audio/final_goodplay_002.mp3",
+          "script": "Perfectly kiting the Bull at maximum range to charge the Super without taking damage at 00:32.",
+          "duration": 6.4,
+          "voice": "en-US-GuyNeural"
+        }
+      ],
+      "mistakes": [
+        {
+          "file": "audio/final_mistake_001.mp3",
+          "script": "Walking directly into the lingering toxic spray of Emz at 00:16, nearly resulting in an early exit.",
+          "duration": 6.8,
+          "voice": "en-US-GuyNeural"
+        },
+        {
+          "file": "audio/final_mistake_002.mp3",
+          "script": "Entering the central lane at 00:24 without scouting the left-side bushes first.",
+          "duration": 4.8,
+          "voice": "en-US-GuyNeural"
+        }
+      ]
+    }
+  },
+  "config": {
+    "deep_model": "gemini-3-flash-preview",
+    "deep_mode": "video_inline",
+    "deep_interval": 10,
+    "final_model": "gemini-3-flash-preview"
+  }
+}

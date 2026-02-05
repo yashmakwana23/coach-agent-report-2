@@ -1,0 +1,184 @@
+[
+  {
+    "clip_number": 1,
+    "frame_range": [
+      1,
+      10
+    ],
+    "game": "Brawl Stars (Solo Showdown)",
+    "situation": "Nita | 8400 HP | Full Ammo | Bottom-left corner in bushes",
+    "happened": "The match started; Nita moved into the open, took significant damage from an Emz's lingering spray, and retreated into the grass to recover.",
+    "good_play": "Retreating into the grass to break line of sight and allow health regeneration after a disadvantageous trade.",
+    "mistake": "Walking directly into the mid-range zone of an Emz where her spray hits most effectively.",
+    "threat": "Emz (Bot 1) to the north-west who controls the immediate corridor.",
+    "tip_type": "POSITIONING",
+    "tip": "Target the power cube boxes to the north-east immediately to gain a health and damage advantage before the center becomes too crowded.",
+    "next_context": "Nita is fully healed and hidden; the player must now decide whether to contest the center power cubes or flank the Emz.",
+    "raw_json": {
+      "game": "Brawl Stars (Solo Showdown)",
+      "situation": "Nita | 8400 HP | Full Ammo | Bottom-left corner in bushes",
+      "happened": "The match started; Nita moved into the open, took significant damage from an Emz's lingering spray, and retreated into the grass to recover.",
+      "good_play": "Retreating into the grass to break line of sight and allow health regeneration after a disadvantageous trade.",
+      "mistake": "Walking directly into the mid-range zone of an Emz where her spray hits most effectively.",
+      "threat": "Emz (Bot 1) to the north-west who controls the immediate corridor.",
+      "tip_type": "POSITIONING",
+      "tip": "Target the power cube boxes to the north-east immediately to gain a health and damage advantage before the center becomes too crowded.",
+      "next_context": "Nita is fully healed and hidden; the player must now decide whether to contest the center power cubes or flank the Emz."
+    },
+    "audio": {
+      "goodplay": {
+        "file": "audio/clip_001_goodplay.mp3",
+        "script": "Retreating into the grass to break line of sight and allow health regeneration after a disadvantageous trade.",
+        "duration": 6.8,
+        "voice": "en-US-GuyNeural"
+      },
+      "mistake": {
+        "file": "audio/clip_001_mistake.mp3",
+        "script": "Walking directly into the mid-range zone of an Emz where her spray hits most effectively.",
+        "duration": 6.0,
+        "voice": "en-US-GuyNeural"
+      },
+      "full": {
+        "file": "audio/clip_001_full.mp3",
+        "script": "Good play: Retreating into the grass to break line of sight and allow health regeneration after a disadvantageous trade.. Mistake: Walking directly into the mid-range zone of an Emz where her spray hits most effectively.. Tip: Target the power cube boxes to the north-east immediately to gain a health and damage advantage before the center becomes too crowded.",
+        "duration": 23.2,
+        "voice": "en-US-GuyNeural"
+      }
+    }
+  },
+  {
+    "clip_number": 2,
+    "frame_range": [
+      11,
+      20
+    ],
+    "game": "Brawl Stars - Solo Showdown",
+    "situation": "Nita | 1100 HP | 1 Power Cube | Center bushes",
+    "happened": "Nita entered the center to grab a power cube but took heavy damage from Emz and Poco.",
+    "good_play": "Secured a power cube before retreating.",
+    "mistake": "Walked directly into Emz's lingering spray; should have waited for the spray to dissipate before moving in.",
+    "threat": "Emz and Poco at 3 o'clock",
+    "tip_type": "DEFENSIVE",
+    "tip": "Retreat further into the top-left bushes immediately because your health is critical and you need to regenerate.",
+    "next_context": "Nita is low health and hiding; watch for incoming brawlers from the north.",
+    "raw_json": {
+      "game": "Brawl Stars - Solo Showdown",
+      "situation": "Nita | 1100 HP | 1 Power Cube | Center bushes",
+      "happened": "Nita entered the center to grab a power cube but took heavy damage from Emz and Poco.",
+      "good_play": "Secured a power cube before retreating.",
+      "mistake": "Walked directly into Emz's lingering spray; should have waited for the spray to dissipate before moving in.",
+      "threat": "Emz and Poco at 3 o'clock",
+      "tip_type": "DEFENSIVE",
+      "tip": "Retreat further into the top-left bushes immediately because your health is critical and you need to regenerate.",
+      "next_context": "Nita is low health and hiding; watch for incoming brawlers from the north."
+    },
+    "audio": {
+      "goodplay": {
+        "file": "audio/clip_002_goodplay.mp3",
+        "script": "Secured a power cube before retreating.",
+        "duration": 2.4,
+        "voice": "en-US-GuyNeural"
+      },
+      "mistake": {
+        "file": "audio/clip_002_mistake.mp3",
+        "script": "Walked directly into Emz's lingering spray; should have waited for the spray to dissipate before moving in.",
+        "duration": 6.8,
+        "voice": "en-US-GuyNeural"
+      },
+      "full": {
+        "file": "audio/clip_002_full.mp3",
+        "script": "Good play: Secured a power cube before retreating.. Mistake: Walked directly into Emz's lingering spray; should have waited for the spray to dissipate before moving in.. Tip: Retreat further into the top-left bushes immediately because your health is critical and you need to regenerate.",
+        "duration": 17.6,
+        "voice": "en-US-GuyNeural"
+      }
+    }
+  },
+  {
+    "clip_number": 3,
+    "frame_range": [
+      21,
+      30
+    ],
+    "game": "Brawl Stars - Solo Showdown",
+    "situation": "Nita | 4186 HP | 3 Ammo | Center-left, retreating north",
+    "happened": "An 8-cube Bull ambushed Nita from the left, dealing massive damage in two shots while Nita was in the open.",
+    "good_play": "Using the corner of the brick wall to create distance and block the Bull's line of fire.",
+    "mistake": "Entering the central lane without scouting the left-side bushes; Nita should have fired a shot to check for high-damage brawlers.",
+    "threat": "8-cube Bull (Bot 6) approaching from the West",
+    "tip_type": "OFFENSIVE",
+    "tip": "Target the Bull from maximum range to charge your Super while staying outside his lethal shotgun spread.",
+    "next_context": "Nita is low health and being chased; watch for the Super charge and potential deployment to distract the Bull.",
+    "raw_json": {
+      "game": "Brawl Stars - Solo Showdown",
+      "situation": "Nita | 4186 HP | 3 Ammo | Center-left, retreating north",
+      "happened": "An 8-cube Bull ambushed Nita from the left, dealing massive damage in two shots while Nita was in the open.",
+      "good_play": "Using the corner of the brick wall to create distance and block the Bull's line of fire.",
+      "mistake": "Entering the central lane without scouting the left-side bushes; Nita should have fired a shot to check for high-damage brawlers.",
+      "threat": "8-cube Bull (Bot 6) approaching from the West",
+      "tip_type": "OFFENSIVE",
+      "tip": "Target the Bull from maximum range to charge your Super while staying outside his lethal shotgun spread.",
+      "next_context": "Nita is low health and being chased; watch for the Super charge and potential deployment to distract the Bull."
+    },
+    "audio": {
+      "goodplay": {
+        "file": "audio/clip_003_goodplay.mp3",
+        "script": "Using the corner of the brick wall to create distance and block the Bull's line of fire.",
+        "duration": 6.8,
+        "voice": "en-US-GuyNeural"
+      },
+      "mistake": {
+        "file": "audio/clip_003_mistake.mp3",
+        "script": "Entering the central lane without scouting the left-side bushes; Nita should have fired a shot to check for high-damage brawlers.",
+        "duration": 8.0,
+        "voice": "en-US-GuyNeural"
+      },
+      "full": {
+        "file": "audio/clip_003_full.mp3",
+        "script": "Good play: Using the corner of the brick wall to create distance and block the Bull's line of fire.. Mistake: Entering the central lane without scouting the left-side bushes; Nita should have fired a shot to check for high-damage brawlers.. Tip: Target the Bull from maximum range to charge your Super while staying outside his lethal shotgun spread.",
+        "duration": 23.2,
+        "voice": "en-US-GuyNeural"
+      }
+    }
+  },
+  {
+    "clip_number": 4,
+    "frame_range": [
+      31,
+      40
+    ],
+    "game": "Brawl Stars - Showdown",
+    "situation": "Nita | 9200 HP (recovered from 312) | Super Charged | Center of map",
+    "happened": "Nita narrowly escaped a high-cube Bull at critical health and is now retreating to the top while fully healing.",
+    "good_play": "Maintaining maximum range from the Bull while at critical HP to allow natural healing to kick in.",
+    "mistake": "None",
+    "threat": "8-cube Bull approaching from the 7 o'clock position.",
+    "tip_type": "DEFENSIVE",
+    "tip": "Deploy your Bear Super directly behind you to create a physical barrier between yourself and the Bull.",
+    "next_context": "Nita is now at full health with a charged Super; monitor the Bull's movement to see if he commits to a charge.",
+    "raw_json": {
+      "game": "Brawl Stars - Showdown",
+      "situation": "Nita | 9200 HP (recovered from 312) | Super Charged | Center of map",
+      "happened": "Nita narrowly escaped a high-cube Bull at critical health and is now retreating to the top while fully healing.",
+      "good_play": "Maintaining maximum range from the Bull while at critical HP to allow natural healing to kick in.",
+      "mistake": "None",
+      "threat": "8-cube Bull approaching from the 7 o'clock position.",
+      "tip_type": "DEFENSIVE",
+      "tip": "Deploy your Bear Super directly behind you to create a physical barrier between yourself and the Bull.",
+      "next_context": "Nita is now at full health with a charged Super; monitor the Bull's movement to see if he commits to a charge."
+    },
+    "audio": {
+      "goodplay": {
+        "file": "audio/clip_004_goodplay.mp3",
+        "script": "Maintaining maximum range from the Bull while at critical HP to allow natural healing to kick in.",
+        "duration": 6.8,
+        "voice": "en-US-GuyNeural"
+      },
+      "full": {
+        "file": "audio/clip_004_full.mp3",
+        "script": "Good play: Maintaining maximum range from the Bull while at critical HP to allow natural healing to kick in.. Tip: Deploy your Bear Super directly behind you to create a physical barrier between yourself and the Bull.",
+        "duration": 14.8,
+        "voice": "en-US-GuyNeural"
+      }
+    }
+  }
+]

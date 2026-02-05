@@ -8,5 +8,30 @@ Thumbs.db
 *.swp
 *.swo
 
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
+config/secrets.json
+secrets/
+
 # Logs
 *.log
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build outputs
+dist/
+build/
+*.pyc
+__pycache__/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/

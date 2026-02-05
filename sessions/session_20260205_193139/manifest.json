@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "session_id": "20260205_193139",
+  "started_at": "2026-02-05T19:31:39.510618",
+  "ended_at": "2026-02-05T19:33:15.520404",
+  "duration_seconds": 40,
+  "frame_count": 40,
+  "capture_fps": 1,
+  "compression": {
+    "resize_pct": 50,
+    "jpeg_quality": 80,
+    "video_quality": 28
+  },
+  "clips": [
+    {
+      "clip_number": 1,
+      "frame_start": 1,
+      "frame_end": 10,
+      "original_video": "clips/original/clip_001.mp4",
+      "compressed_video": "clips/compressed/clip_001.mp4",
+      "screenshot_dir": "screenshots/original/clip_01",
+      "compressed_screenshot_dir": "screenshots/compressed/clip_01"
+    },
+    {
+      "clip_number": 2,
+      "frame_start": 11,
+      "frame_end": 20,
+      "original_video": "clips/original/clip_002.mp4",
+      "compressed_video": "clips/compressed/clip_002.mp4",
+      "screenshot_dir": "screenshots/original/clip_02",
+      "compressed_screenshot_dir": "screenshots/compressed/clip_02"
+    },
+    {
+      "clip_number": 3,
+      "frame_start": 21,
+      "frame_end": 30,
+      "original_video": "clips/original/clip_003.mp4",
+      "compressed_video": "clips/compressed/clip_003.mp4",
+      "screenshot_dir": "screenshots/original/clip_03",
+      "compressed_screenshot_dir": "screenshots/compressed/clip_03"
+    },
+    {
+      "clip_number": 4,
+      "frame_start": 31,
+      "frame_end": 40,
+      "original_video": "clips/original/clip_004.mp4",
+      "compressed_video": "clips/compressed/clip_004.mp4",
+      "screenshot_dir": "screenshots/original/clip_04",
+      "compressed_screenshot_dir": "screenshots/compressed/clip_04"
+    }
+  ],
+  "full_video": "full_match.mp4",
+  "game_name": "",
+  "game_package": "",
+  "status": "complete"
+}

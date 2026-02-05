@@ -107,24 +107,48 @@
 
         const escaped = escapeHtml(text);
 
-        // Match multiple timestamp formats:
+        // First handle comma-separated timestamps like (10s-20s, 20s-30s)
+        let processed = escaped.replace(/\(([^)]+,\s*[^)]+)\)/g, (match, content) => {
+            // Check if this looks like comma-separated timestamps
+            if (/\d+s/.test(content)) {
+                // Split by comma and process each timestamp
+                const parts = content.split(/,\s*/);
+                const clickable = parts.map(part => {
+                    const secMatch = part.match(/(\d+)s/);
+                    if (secMatch) {
+                        const totalSeconds = parseInt(secMatch[1]);
+                        const clipNumber = Math.floor(totalSeconds / clipInterval) + 1;
+                        const finalParam = finalIndex !== null ? `, ${finalIndex}` : ', null';
+                        return `<span class="clickable-timestamp" onclick="window.openVideoOverlay(${clipNumber}, 'Clip ${clipNumber}', '', '${context}'${finalParam})" data-clip="${clipNumber}" data-time="${totalSeconds}" data-context="${context}" data-final-index="${finalIndex}">${part}</span>`;
+                    }
+                    return part;
+                }).join(', ');
+                return `(${clickable})`;
+            }
+            return match; // Not comma-separated timestamps, leave as-is
+        });
+
+        // Match single timestamp formats:
         // 1. (around 0:12-0:15) - with "around" and time range M:SS
         // 2. (0:12-0:15) - without "around" M:SS format
         // 3. [0:12] - square brackets M:SS format
-        // 4. (14s-16s) - seconds only with "s" suffix
-        // 5. (14s) - single second with "s" suffix
-        const timestampPattern = /\((?:around\s+)?(\d{1,2}):(\d{2})(?:-\d{1,2}:\d{2})?\)|\[(\d{1,2}):(\d{2})\]|\((\d{1,3})s(?:-\d{1,3}s)?\)/g;
+        // 4. (around 14s-16s) - seconds only with "around" and "s" suffix
+        // 5. (14s-16s) - seconds only with "s" suffix
+        // 6. (around 14s) - single second with "around" and "s" suffix
+        // 7. (14s) - single second with "s" suffix
+        // 8. 00:16 - bare timestamp MM:SS or M:SS format
+        const timestampPattern = /\((?:around\s+)?(\d{1,2}):(\d{2})(?:-\d{1,2}:\d{2})?\)|\[(\d{1,2}):(\d{2})\]|\((?:around\s+)?(\d{1,3})s(?:-\d{1,3}s)?\)|(?<!\d)(\d{1,2}):(\d{2})(?!\d)/g;
 
-        return escaped.replace(timestampPattern, (match, min1, sec1, min2, sec2, secOnly) => {
+        return processed.replace(timestampPattern, (match, min1, sec1, min2, sec2, secOnly, min3, sec3) => {
             let totalSeconds;
 
             if (secOnly) {
                 // Format: (14s) or (14s-16s)
                 totalSeconds = parseInt(secOnly);
             } else {
-                // Format: M:SS or [M:SS]
-                const minutes = min1 || min2;
-                const seconds = sec1 || sec2;
+                // Format: M:SS, [M:SS], or bare MM:SS
+                const minutes = min1 || min2 || min3;
+                const seconds = sec1 || sec2 || sec3;
                 totalSeconds = parseInt(minutes) * 60 + parseInt(seconds);
             }
 
@@ -363,12 +387,16 @@
                 });
 
                 video.addEventListener('pause', () => {
-                    if (!audio.paused) audio.pause();
+                    // Only pause audio if video was manually paused, not when it naturally ended
+                    if (!audio.paused && video.currentTime < video.duration - 0.1) {
+                        audio.pause();
+                    }
                 });
 
+                // When video ends, let audio continue playing
                 video.addEventListener('ended', () => {
-                    if (!audio.paused) audio.pause();
-                    audio.currentTime = 0;
+                    // Don't pause audio - let it finish naturally
+                    console.log('Video ended, audio will continue playing');
                 });
             }
         });
@@ -507,7 +535,12 @@
 
             // Sync audio with video play/pause
             player.addEventListener('play', () => audio.play().catch(() => {}));
-            player.addEventListener('pause', () => audio.pause());
+            player.addEventListener('pause', () => {
+                // Only pause audio if video was manually paused, not when it naturally ended
+                if (player.currentTime < player.duration - 0.1) {
+                    audio.pause();
+                }
+            });
         } else {
             // No audio available at all, hide button
             console.log('No audio available for clip', clipNumber);
