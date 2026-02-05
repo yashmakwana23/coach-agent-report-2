@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Match Coach Report - Demo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/scrollytelling.css">
+    <link rel="stylesheet" href="css/split-screen.css">
+    <link rel="stylesheet" href="css/infographic.css">
+    <link rel="stylesheet" href="css/editorial.css">
+    <script>
+        // Static session ID for demo
+        window.SESSION_ID = "session_20260205_152317";
+        // Static mode - load from local JSON file
+        window.STATIC_MODE = true;
+    </script>
+</head>
+<body data-theme="infographic">
+
+    <!-- Loading state -->
+    <div id="loader">
+        <div class="loader-ring"></div>
+        <div class="loader-text">Loading report...</div>
+    </div>
+
+    <!-- Report content (rendered dynamically by JS) -->
+    <main id="app"></main>
+
+    <!-- Video overlay (bottom popup for timestamp clicks) -->
+    <div id="video-overlay">
+        <div class="vo-container">
+            <div class="vo-video">
+                <video id="vo-player" preload="metadata" playsinline></video>
+                <audio id="vo-audio" preload="auto"></audio>
+
+                <!-- Custom video controls -->
+                <div class="vo-controls">
+                    <div class="vo-time">
+                        <span id="vo-current-time">0:00</span>
+                        <span class="vo-time-sep">/</span>
+                        <span id="vo-duration">0:00</span>
+                    </div>
+                    <button class="vo-ctrl-btn vo-play-btn" onclick="window.toggleVideoPlay()" title="Play/Pause">
+                        <span id="vo-play-icon">▶</span>
+                    </button>
+                    <button class="vo-ctrl-btn vo-fullscreen-btn" onclick="window.toggleFullscreen()" title="Fullscreen">
+                        <span>⛶</span>
+                    </button>
+                    <button id="vo-audio-btn" class="vo-ctrl-btn vo-audio-btn" onclick="window.toggleAudio()" title="Mute audio">
+                        <span id="vo-audio-icon">🔊</span>
+                    </button>
+                    <button class="vo-ctrl-btn vo-download-btn" onclick="window.downloadVideo()" title="Download">
+                        <span>⬇</span>
+                    </button>
+                </div>
+            </div>
+            <div class="vo-info">
+                <div class="vo-header">
+                    <div class="vo-title" id="vo-title">Clip Preview</div>
+                    <button class="vo-close" onclick="window.closeVideoOverlay()">Close ✕</button>
+                </div>
+                <div class="vo-text" id="vo-text"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Theme switcher bar -->
+    <nav id="theme-bar">
+        <button class="tb-btn" data-theme="scrollytelling">
+            <span class="tb-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 2h10v1H3V2zm0 3h10v1H3V5zm0 3h7v1H3V8zm0 3h10v1H3v-1zm0 3h5v1H3v-1z" fill="currentColor"/></svg></span>
+            <span class="tb-label">Story</span>
+        </button>
+        <button class="tb-btn" data-theme="split-screen">
+            <span class="tb-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="1" y="2" width="6" height="12" rx="1" stroke="currentColor" stroke-width="1.5" fill="none"/><rect x="9" y="2" width="6" height="12" rx="1" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></span>
+            <span class="tb-label">Split</span>
+        </button>
+        <button class="tb-btn active" data-theme="infographic">
+            <span class="tb-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="2" y="9" width="3" height="5" rx="0.5" fill="currentColor"/><rect x="6.5" y="5" width="3" height="9" rx="0.5" fill="currentColor"/><rect x="11" y="2" width="3" height="12" rx="0.5" fill="currentColor"/></svg></span>
+            <span class="tb-label">Visual</span>
+        </button>
+        <button class="tb-btn" data-theme="editorial">
+            <span class="tb-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 2h12v2H2V2zm0 4h5v8H2V6zm7 0h5v3H9V6zm0 5h5v3H9v-3z" fill="currentColor"/></svg></span>
+            <span class="tb-label">Editorial</span>
+        </button>
+    </nav>
+
+    <!-- Theme renderers -->
+    <script src="js/scrollytelling.js"></script>
+    <script src="js/split-screen.js"></script>
+    <script src="js/infographic.js"></script>
+    <script src="js/editorial.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

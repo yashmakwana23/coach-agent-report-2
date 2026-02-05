@@ -1,0 +1,149 @@
+{
+  "session_id": "20260205_152317",
+  "game_name": "Brawl Stars",
+  "game_package": "com.supercell.brawlstars",
+  "duration_seconds": 24,
+  "total_frames": 24,
+  "clips_analyzed": 3,
+  "clips": [
+    {
+      "clip_number": 1,
+      "start_time": 1,
+      "end_time": 10,
+      "type": "ENEMY_READ",
+      "situation": "Player is on the loading screen, preparing to enter a Friendly Battle as Nita.",
+      "good_play": "None",
+      "mistake": "None",
+      "threat": "Clear",
+      "tip": "Identify enemy brawlers and the map layout during the loading screen to plan your opening strategy.",
+      "audio": {
+        "full": {
+          "file": "audio/clip_001_full.mp3",
+          "script": "Tip: Identify enemy brawlers and the map layout during the loading screen to plan your opening strategy.",
+          "duration": 6.8,
+          "voice": "en-US-GuyNeural"
+        }
+      }
+    },
+    {
+      "clip_number": 2,
+      "start_time": 11,
+      "end_time": 20,
+      "type": "OFFENSIVE",
+      "situation": "Nita at 4400 HP, 1 Power Cube, 3 ammo, Super not charged, positioned behind walls in the center-left.",
+      "good_play": "Maintained full health and used walls for cover.",
+      "mistake": "None",
+      "threat": "Enemy brawler (unseen) breaking boxes to the right.",
+      "tip": "Push the enemy breaking boxes to your right - they are distracted and you have full health!",
+      "audio": {
+        "goodplay": {
+          "file": "audio/clip_002_goodplay.mp3",
+          "script": "Maintained full health and used walls for cover.",
+          "duration": 3.2,
+          "voice": "en-US-GuyNeural"
+        },
+        "full": {
+          "file": "audio/clip_002_full.mp3",
+          "script": "Good play: Maintained full health and used walls for cover.. Tip: Push the enemy breaking boxes to your right - they are distracted and you have full health!.",
+          "duration": 11.200000000000001,
+          "voice": "en-US-GuyNeural"
+        }
+      }
+    },
+    {
+      "clip_number": 3,
+      "start_time": 21,
+      "end_time": 24,
+      "type": "DEFENSIVE",
+      "situation": "Nita at full health, full ammo, Super and Gadget ready, positioned in the center near boxes, observing a low-HP Colt and a full-HP Bull.",
+      "good_play": "Defeating the low-HP Colt and using the gadget for shield during the engagement.",
+      "mistake": "Overextending after defeating Colt, leading to defeat by Bull. Should have retreated or repositioned after the kill, recognizing the Bull's threat.",
+      "threat": "Bull (Bot 4) from the right, with high health and close-range damage.",
+      "tip": "Retreat from the aggressive Bull on your right \u2013 you are low health and he can defeat you quickly.",
+      "audio": {
+        "goodplay": {
+          "file": "audio/clip_003_goodplay.mp3",
+          "script": "Defeating the low-HP Colt and using the gadget for shield during the engagement.",
+          "duration": 5.2,
+          "voice": "en-US-GuyNeural"
+        },
+        "mistake": {
+          "file": "audio/clip_003_mistake.mp3",
+          "script": "Overextending after defeating Colt, leading to defeat by Bull. Should have retreated or repositioned after the kill, recognizing the Bull's threat.",
+          "duration": 8.4,
+          "voice": "en-US-GuyNeural"
+        },
+        "full": {
+          "file": "audio/clip_003_full.mp3",
+          "script": "Good play: Defeating the low-HP Colt and using the gadget for shield during the engagement.. Mistake: Overextending after defeating Colt, leading to defeat by Bull. Should have retreated or repositioned after the kill, recognizing the Bull's threat.. Tip: Retreat from the aggressive Bull on your right \u2013 you are low health and he can defeat you quickly.",
+          "duration": 22.8,
+          "voice": "en-US-GuyNeural"
+        }
+      }
+    }
+  ],
+  "final_analysis": {
+    "grade": "C",
+    "grade_reason": "The player showed good execution in a mid-game engagement but immediately followed it with a critical overextension, leading to a quick defeat. Early game was too passive, missing an opportunity for an advantage.",
+    "match_result": "Loss - 6th Place",
+    "primary_focus": "Situational awareness and knowing when to engage versus disengage.",
+    "timeline": {
+      "early": "The player spent the initial phase on the loading screen, then spawned as Nita and broke one power cube box. They remained behind cover, observing the map.",
+      "mid": "Nita maintained full health and position behind a wall, gathering one power cube. An enemy was observed breaking boxes to the right but was not engaged.",
+      "late": "The player engaged a low-HP Colt, successfully defeating them and using a gadget. However, they immediately overextended into an aggressive Bull and were defeated."
+    },
+    "good_plays": [
+      "Successfully defeating the low-HP Colt (around 0:21-0:22)",
+      "Effective use of the gadget (Faux Fur) during the engagement with Colt (around 0:21-0:22)"
+    ],
+    "mistakes": [
+      "Overextending immediately after defeating Colt, leading to defeat by the aggressive Bull (around 0:22-0:23). Instead, the player should have retreated to heal or reposition after securing the kill.",
+      "Being too passive in the early game (around 0:15-0:18) when an enemy was distracted breaking boxes. The player should have pushed to gain an early power cube advantage."
+    ],
+    "missed_opportunities": [
+      "Not capitalizing on the distracted enemy breaking boxes in the early game to secure an additional power cube or eliminate a threat.",
+      "Failing to retreat after defeating Colt, missing the chance to consolidate the advantage and survive longer."
+    ],
+    "next_match_tips": [
+      "During the loading screen, actively identify enemy brawlers and map layout to plan your opening strategy.",
+      "Be more assertive in the early game when opportunities arise, such as pushing distracted enemies to gain power cubes.",
+      "After securing a kill or taking damage, prioritize retreating to safety and healing before re-engaging, especially against strong close-range brawlers like Bull."
+    ],
+    "audio": {
+      "good_plays": [
+        {
+          "file": "audio/final_goodplay_001.mp3",
+          "script": "Successfully defeating the low-HP Colt (around 0:21-0:22).",
+          "duration": 2.8000000000000003,
+          "voice": "en-US-GuyNeural"
+        },
+        {
+          "file": "audio/final_goodplay_002.mp3",
+          "script": "Effective use of the gadget (Faux Fur) during the engagement with Colt (around 0:21-0:22).",
+          "duration": 5.6000000000000005,
+          "voice": "en-US-GuyNeural"
+        }
+      ],
+      "mistakes": [
+        {
+          "file": "audio/final_mistake_001.mp3",
+          "script": "Overextending immediately after defeating Colt, leading to defeat by the aggressive Bull (around 0:22-0:23). Instead, the player should have retreated to heal or reposition after securing the kill.",
+          "duration": 11.200000000000001,
+          "voice": "en-US-GuyNeural"
+        },
+        {
+          "file": "audio/final_mistake_002.mp3",
+          "script": "Being too passive in the early game (around 0:15-0:18) when an enemy was distracted breaking boxes. The player should have pushed to gain an early power cube advantage.",
+          "duration": 11.200000000000001,
+          "voice": "en-US-GuyNeural"
+        }
+      ]
+    }
+  },
+  "config": {
+    "deep_model": "gemini-2.5-flash",
+    "deep_mode": "video_inline",
+    "deep_interval": 10,
+    "final_model": "gemini-2.5-flash"
+  }
+}
